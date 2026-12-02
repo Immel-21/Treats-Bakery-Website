@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <!-- Ensures the website scales correctly on mobile devices -->
+    <link rel="stylesheet" href="CSS/myCss.css">
+    <link rel="icon" type="image/png" href="assets/images/Logo.png">    <!-- Favicon (icon in the browser tab) --> 
+    <!-- Primary Meta Tags -->
+    <title>Treats Bakery | Fresh Cakes, Pastries & Bread in Cape Town</title> <!-- Page title (shows in browser tab & Google search) -->
+    <meta name="description" content="Treats Bakery in Cape Town offers fresh cakes, pastries, cupcakes, and artisan bread made daily with love. Order online or visit us for sweet, homemade goodness.">
+    <meta name="keywords" content="Treats Bakery, bakery Cape Town, cakes, pastries, cupcakes, bread, homemade desserts, custom cakes, local bakery, fresh bakes">
+    <meta name="author" content="Immel - Treats Bakery">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"> <!--date and time style-->
+  </head>
+
+    <!-- Header section: contains logo, site title, and navigation menu -->
+    <header>
+        <div class="logo">
+          <!-- Logo of the bakery -->
+         <img src="assets/images/Logo.png" alt="website logo" title="Bakery logo" width="60px">
+        </div>
+
+       
+        <!-- Website title -->
+        <div class="site-title">Treats Bakery</div>
+
+         <div class="mode">
+           <button id="darkModeToggle" class="dark-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+        </div>
+           
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div> <!-- Hamburger icon -->
+
+         <!-- Navigation links for different pages -->
+        <div class="nav-links" id="navLinks">
+          <a href="index.html">Home</a>
+          <a href="About.html">About Us</a>
+          <a href="Products.html">Products</a>
+          <a href="Gallery.html">Gallery</a>
+          <a href="Enquiry.html">Enquiry</a>
+          <a href="Contact.html">Contact Us</a>
+        </div>
+    </header><br>
+
+    <body>
+    <main>
+
+       <!-- Hero Section: intro image, welcome message, specials table,dcorative box, video -->
+   
+       <section class="hero">
+    <!-- ✅ Your actual bakery image -->
+    <img src="assets/images/hero.jpg" alt="Fresh bakery display">
+
+    <div class="hero-content">
+      <h1>WELCOME TO TREATS<br>BAKERY</h1>
+      <p>Freshly baked happiness made daily with love ❤️</p>
+      <a href="Products.html" class="btn-hero">Shop Now</a>
+    </div>
+  </section><br>
+      
+         <div class="container-box">
+            <h1 class="decorative-heading">Visit our Gallery</h1>
+            <p class="decorative-paragraph">Explore a visual feast of our finest pastries, cakes, and desserts crafted to perfection.</p>
+            <a href="Gallery.html">
+            <button class="decorative-button">Click Me</button>
+            </a>
+
+        </div><br>
+
+       <!-- Specials table -->
+       <h2>Today's Specials</h2>
+      <table class="specials">
+        <tr>
+          <th>Product Name</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Chocolate Croissant</td>
+          <td>R25</td>
+        </tr>
+        <tr>
+          <td>Red Velvet Cupcake</td>
+          <td>R37</td>
+        </tr>
+        <tr>
+          <td>Blueberry Muffin</td>
+          <td>R20</td>
+        </tr>
+      </table><br><br>
+
+        <section class="intro-paragraph">
+           <p><strong>We're so happy to have you here. At Treats Bakery, you'll always find something fresh, sweet and made with
+            love. Whether you're picking up your daily pastry, celebrating with a special cake or just craving a little treat 
+             you're always Welcome.</strong></p>
+
+             <p><strong>Come in, enjoy and make yourself at home. Click 
+             <a href="Contact.html">here</a> to contact us.</strong></p>
+        </section><br>
+
+        <!-- Background video loop -->
+        <video autoplay muted loop>
+            <source src="assets/images/videoplayback.mp4" type="video/mp4">
+        </video><br>
+
+ 
+    
+  </main>
+        <!-- Footer Section -->
+      <footer>
+                <!-- Back to top -->
+        <div class="back-to-top">
+          <a href="#top"><strong>Back to top</strong></a>
+         </div>
+
+         <div class="footer-top">
+            <!-- Left: Copyright & Quick Links -->
+          <div class="footer-left">
+           <p>&copy; 2025 Treats Bakery - All rights reserved</p>
+           <ul class="quick-links">
+             <li><a href="index.html">Home</a></li>
+             <li><a href="About.html">About Us</a></li>
+             <li><a href="Products.html">Products</a></li>
+             <li><a href="Gallery.html">Gallery</a></li>
+             <li><a href="Enquiry.html">Enquiry</a></li>
+             <li><a href="Contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+             <!-- Center: Contact Info & Hours -->
+          <div class="footer-center">
+           <p><strong>📍 Address:</strong> 104 Caledon St, Townsend Estate, Cape Town</p>
+           <p><strong>📞 Phone:</strong> +27 670 122 300</p>
+           <p><strong>✉️ Email:</strong> 
+           <a href="mailto:info@treatsbakery.co.za">info@treatsbakery.co.za</a>
+           </p>
+           <p><strong>⏰ Hours:</strong> Mon–Sat 7:00 AM – 6:00 PM | Sun Closed</p>
+              <!-- Date and time Script -->
+               <h2>Current date and time</h2>
+            <div class="clock-container">
+               <div id="digital-clock" class="digital-clock">
+                 <div class="time">00:00:00</div>
+                 <div class="date">Loading...</div>
+               </div>
+            </div>
+
+
+
+            <!-- Small Map -->
+           <div class="footer-map">
+              <iframe 
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.3125935355074!2d18.539427975710225!3d-33.90735347321187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!
+               1s0x1dcc5b9767a5ff47%3A0xdc1af4a0c62d4545!2s104%20Caledon%20St%2C%20Townsend%20Estate%
+               2C%20Cape%20Town%2C%207460!5e0!3m2!1sen!2sza!4v1754692540704!5m2!1sen!2sza"
+               width="480" height="150" style="border:0;" allowfullscreen="" loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+           <!-- Right: Social Media -->
+          <div class="footer-right">
+            <p><strong>Follow us:</strong></p>
+            <a href="https://facebook.com" target="_blank">
+            <img src="assets/images/facebook image.png" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+            <img src="assets/images/instagram.jpg" alt="Instagram">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+            <img src="assets/images/X_logo.jpg" alt="Twitter">
+            </a>
+           </div>
+         </div>
+      </footer>
+     
+    </body>
+    <script src="Js/Script.js"></script>
+</html>

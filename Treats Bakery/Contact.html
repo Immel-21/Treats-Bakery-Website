@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Ensures the website scales correctly on mobile devices -->
+    <link rel="stylesheet" href="CSS/myCss.css">
+    <link rel="icon" type="image/png" href="assets/images/Logo.png">    <!-- Favicon (icon in the browser tab) -->
+    <title>Contact Us | Treats Bakery Cape Town</title> <!-- Page title (shows in browser tab & Google search) -->
+    <meta name="description" content="Get in touch with Treats Bakery for orders, questions, or feedback. Call us at +27 670 122 300 or email info@treatsbakery.co.za.">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+  </head>
+
+    <!-- Header section: contains logo, site title, and navigation menu -->
+    <header>
+      <div class="logo">
+
+        <!-- Logo of the bakery -->
+        <img src="assets/images/Logo.png" alt="website logo" title="Bakery logo" width="60px">
+      </div>
+
+       <!-- Website title -->
+      <div class="site-title">Treats Bakery</div>
+
+       <div class="mode">
+           <button id="darkModeToggle" class="dark-toggle" aria-label="Toggle Dark Mode"  title="Toggle Dark Mode">🌙</button>
+        </div>
+    
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>  <!-- Hamburger icon -->
+        
+      <!-- Navigation links for different pages -->
+      <div class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="About.html">About Us</a>
+        <a href="Products.html">Products</a>
+        <a href="Gallery.html">Gallery</a>
+        <a href="Enquiry.html">Enquiry</a>
+        <a href="Contact.html">Contact Us</a>
+      </div>
+  
+    </header>
+
+    <body>
+    <main>
+          <!-- Contact container: holds contact info and form side by side -->
+        <div class="contact-container">
+             <!-- Left Info Panel -->
+         <div class="contact-info-panel">
+           <h2>🍰 TREATS BAKERY</h2>
+           <p>Delicious handmade cakes, pastries, and bread across Cape Town.  
+             Contact us for custom orders or catering we respond within 24 hours.</p>
+
+            <p><span>📞</span> +27 670 122 300</p>
+            <p><span>✉️</span> info@treatsbakery.co.za</p>
+            <p><span>📍</span> 104 Caledon St, Townsend Estate, Cape Town</p>
+
+          <div class="social-icons">
+             <a href="https://facebook.com" target="_blank"><img src="assets/images/facebook image.png" alt="Facebook"></a>
+             <a href="https://instagram.com" target="_blank"><img src="assets/images/instagram.jpg" alt="Instagram"></a>
+             <a href="https://twitter.com" target="_blank"><img src="assets/images/X_logo.jpg" alt="Twitter"></a>
+             <a href="https://wa.me/27670122300" target="_blank"><img src="assets/images/Whatsapplogo.png" alt="WhatsApp"></a>
+          </div>
+       </div>
+
+            <!-- Right Enquiry Form -->
+        <div class="contact-form-panel">
+            <h3>📩 Enquiry Form</h3>
+            <form id="contactForm" onsubmit="return validateForm()">
+               <input type="text" id="name" name="name" placeholder="Your Name" required>
+               <input type="email" id="email" name="email" placeholder="Your Email" required>
+               <input type="text" id="subject" name="subject" placeholder="Subject" required>
+               <textarea id="message" name="message" rows="4" placeholder="Your Message" required></textarea>
+
+                <button type="submit"><span>📨</span> Send Message</button>
+           </form>
+
+                    <!-- Error message -->
+               <p id="errorMsg" class="error"></p>
+          </div>
+        </div>
+
+  
+        <!-- Embedded Google Map showing bakery location -->
+        <div class="map-container">
+        
+           <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.
+           3125935355074!2d18.539427975710225!3d-33.90735347321187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.
+           1!3m3!1m2!1s0x1dcc5b9767a5ff47%3A0xdc1af4a0c62d4545!2s104%20Caledon%20St%2C%20Townsend%20Estat
+           e%2C%20Cape%20Town%2C%207460!5e0!3m2!1sen!2sza!4v1754692540704!5m2!1sen!2sza"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+        </div>
+    </main>
+          <!-- Footer Section -->
+      <footer>
+                <!-- Back to top -->
+        <div class="back-to-top">
+          <a href="#top"><strong>Back to top</strong></a>
+         </div>
+
+         <div class="footer-top">
+            <!-- Left: Copyright & Quick Links -->
+          <div class="footer-left">
+           <p>&copy; 2025 Treats Bakery - All rights reserved</p>
+           <ul class="quick-links">
+             <li><a href="index.html">Home</a></li>
+             <li><a href="About.html">About Us</a></li>
+             <li><a href="Products.html">Products</a></li>
+             <li><a href="Gallery.html">Gallery</a></li>
+             <li><a href="Enquiry.html">Enquiry</a></li>
+             <li><a href="Contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+             <!-- Center: Contact Info & Hours -->
+          <div class="footer-center">
+           <p><strong>📍 Address:</strong> 104 Caledon St, Townsend Estate, Cape Town</p>
+           <p><strong>📞 Phone:</strong> +27 670 122 300</p>
+           <p><strong>✉️ Email:</strong> 
+           <a href="mailto:info@treatsbakery.co.za">info@treatsbakery.co.za</a>
+           </p>
+           <p><strong>⏰ Hours:</strong> Mon–Sat 7:00 AM – 6:00 PM | Sun Closed</p>
+
+             <!-- Date and time Script -->
+              <h2>Current date and time</h2>
+            <div class="clock-container">
+               <div id="digital-clock" class="digital-clock">
+                 <div class="time">00:00:00</div>
+                 <div class="date">Loading...</div>
+               </div>
+            </div>
+
+
+           <!-- Small Map -->
+           <div class="footer-map">
+              <iframe 
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.3125935355074!2d18.539427975710225!3d-33.90735347321187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!
+               1s0x1dcc5b9767a5ff47%3A0xdc1af4a0c62d4545!2s104%20Caledon%20St%2C%20Townsend%20Estate%
+               2C%20Cape%20Town%2C%207460!5e0!3m2!1sen!2sza!4v1754692540704!5m2!1sen!2sza"
+               width="480" height="150" style="border:0;" allowfullscreen="" loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+           <!-- Right: Social Media -->
+          <div class="footer-right">
+            <p><strong>Follow us:</strong></p>
+            <a href="https://facebook.com" target="_blank">
+            <img src="assets/images/facebook image.png" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+            <img src="assets/images/instagram.jpg" alt="Instagram">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+            <img src="assets/images/X_logo.jpg" alt="Twitter">
+            </a>
+           </div>
+         </div>
+      </footer>
+
+        
+       
+    </body>
+    <script src="Js/Script.js"></script>
+    
+</html>

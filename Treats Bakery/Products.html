@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">    <!-- Ensures the website scales correctly on mobile devices -->
+    <link rel="stylesheet" href="CSS/myCss.css">
+    <link rel="icon" type="image/png" href="assets/images/Logo.png">    <!-- Favicon (icon in the browser tab) -->
+    <title>Our Products | Fresh Cakes, Cupcakes & Bread - Treats Bakery</title><!-- Page title (shows in browser tab & Google search) -->
+    <meta name="description" content="Browse our range of delicious cakes, cupcakes, pastries, and freshly baked bread. Made with love daily at Treats Bakery, Cape Town.">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet"> <!--date and time style-->
+  </head>
+
+      <!-- Header section: contains logo, site title, and navigation menu -->
+     <header>
+  <div class="logo">
+      <!-- Logo of the bakery -->
+      <img src="assets/images/Logo.png" alt="website logo" title="Bakery logo" width="60px">
+  </div>
+
+    <!-- Website title -->
+  <div class="site-title">Treats Bakery</div>
+
+   <div class="mode">
+           <button id="darkModeToggle" class="dark-toggle" aria-label="Toggle Dark Mode" title="Toggle Dark Mode">🌙</button>
+        </div>
+
+  <div class="hamburger" onclick="toggleMenu()">&#9776;</div>  <!-- Hamburger icon -->
+  
+     <!-- Navigation links for different pages -->
+  <div class="nav-links" id="navLinks">
+      <a href="index.html">Home</a>
+      <a href="About.html">About Us</a>
+      <a href="Products.html">Products</a>
+      <a href="Gallery.html">Gallery</a>
+      <a href="Enquiry.html">Enquiry</a>
+      <a href="Contact.html">Contact Us</a>
+  </div>
+</header>
+
+ <body>
+   <main>
+
+     <!-- QUOTE CALCULATOR SECTION -->
+    <section class="quote-container" aria-labelledby="quote-heading">
+       <h2 id="quote-heading">Estimate Your Order Total</h2>
+
+      <div class="service-row">
+         <label class="service">
+         <input type="checkbox" class="service-item" value="250">
+         <span class="service-name">Chocolate Fudge Cake</span>
+         </label>
+         <span class="service-price">R250</span>
+      </div>
+
+     <div class="service-row">
+       <label class="service">
+       <input type="checkbox" class="service-item" value="120">
+       <span class="service-name">Red Velvet Cupcakes (4 pack)</span>
+       </label>
+       <span class="service-price">R120</span>
+     </div>
+
+     <div class="service-row">
+       <label class="service">
+       <input type="checkbox" class="service-item" value="80">
+       <span class="service-name">Croissants (4 pack)</span>
+       </label>
+       <span class="service-price">R80</span>
+     </div>
+
+     <div class="service-row">
+       <label class="service">
+       <input type="checkbox" class="service-item" value="300">
+       <span class="service-name">Blueberry Cheesecake</span>
+       </label>
+       <span class="service-price">R300</span>
+     </div>
+
+     <div class="service-row">
+       <label class="service">
+       <input type="checkbox" class="service-item" value="450">
+       <span class="service-name">Custom Birthday Cake</span>
+       </label>
+       <span class="service-price">R450</span>
+     </div>
+
+       <button id="calculateBtn" class="calc-btn" type="button">Calculate Total</button>
+
+      <div class="total" id="totalDisplay">Total: R0</div>
+    </section>
+      <!-- Shopping Cart Section -->
+    <section class="your-cart">
+      <h2>Your Cart</h2>
+      <div id="cart-items">
+        <p>Your cart is empty.</p> <!-- Placeholder for cart items -->
+      </div>
+    </section>
+
+      <!-- Buttons for cart actions -->
+    <section class="button">
+      <div class="cart-buttons">
+        <button id="clear-cart">Clear Cart</button>
+        <a href="checkout.html">
+         <button id="checkout-button">Go to Checkout</button>
+         </a> 
+      </div>
+    </section>
+
+          <!-- Notification popup for cart actions -->
+        <div id="notification" class="notification"></div>
+
+          <!-- ===== PRODUCTS ===== -->
+  <section class="products">
+    <h2>Our Delicious Products</h2><br>
+    <div class="product-list">
+
+      <div class="product-item">
+        <img src="assets/images/Product1.jpeg" alt="Chocolate Fudge Cake">
+        <h3>Chocolate Fudge Cake</h3>
+        <p>Price: R250.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Chocolate Fudge Cake">Leave a Review</button>
+        <button class="open-modal1" data-product="Chocolate Fudge Cake">View Details</button>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/images/Product2.jpeg" alt="Red Velvet Cupcakes">
+        <h3>Red Velvet Cupcakes (4 pack)</h3>
+        <p>Price: R120.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Red Velvet Cupcakes">Leave a Review</button>
+        <button class="open-modal1" data-product="Red Velvet Cupcakes">View Details</button>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/images/Product3.jpg" alt="Croissants">
+        <h3>Freshly Baked Croissants (4 pack)</h3>
+        <p>Price: R80.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Freshly Baked Croissants">Leave a Review</button>
+        <button class="open-modal1" data-product="Freshly Baked Croissants">View Details</button>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/images/Product4.jpeg" alt="Blueberry Cheesecake">
+        <h3>Blueberry Cheesecake</h3>
+        <p>Price: R300.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Blueberry Cheesecake">Leave a Review</button>
+        <button class="open-modal1" data-product="Blueberry Cheesecake">View Details</button>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/images/Product5.jpg" alt="Custom Birthday Cake">
+        <h3>Custom Birthday Cake</h3>
+        <p>Price: R450.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Custom Birthday Cake">Leave a Review</button>
+        <button class="open-modal1" data-product="Custom Birthday Cake">View Details</button>
+      </div>
+
+       <div class="product-item">
+        <img src="assets/images/Product6.jpg" alt="Mini cakes">
+        <h3>Mini cakes</h3>
+        <p>Price: R150.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Mini cakes">Leave a Review</button>
+        <button class="open-modal1" data-product="Mini cakes">View Details</button>
+      </div>
+
+
+      <div class="product-item">
+        <img src="assets/images/Product7.jpg" alt="Bread Bakery">
+        <h3>Bread Bakery</h3>
+        <p>Price: R10.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Bread Bakery">Leave a Review</button>
+        <button class="open-modal1" data-product="Bread Bakery">View Details</button>
+      </div>
+
+      <div class="product-item">
+        <img src="assets/images/Product8.jpg" alt="Box of assorted pastries 12 pieces">
+        <h3>Box of assorted pastries 12 pieces</h3>
+        <p>Price: R15.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Box of assorted pastries 12 pieces">Leave a Review</button>
+        <button class="open-modal1" data-product="Box of assorted pastries 12 pieces">View Details</button>
+      </div>
+      
+
+       <div class="product-item">
+        <img src="assets/images/Product9.jpg" alt="Chocolate Banana Muffin">
+        <h3> Chocolate Banana Muffin</h3>
+        <p>Price: R35.00</p>
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="leave-review" data-product="Chocolate Banana Muffin">Leave a Review</button>
+        <button class="open-modal1" data-product="Chocolate Banana Muffin">View Details</button>
+      </div>
+    </div>
+  </section>
+
+      <div id="productModal1" class="modal1">
+       <div class="modal1-content">
+    <span class="close">&times;</span>
+    <img id="modal1-image" src="" alt="">
+    <h3 id="modal1-title"></h3>
+    <p id="modal1-description"></p>
+    <p id="modal1-price"></p>
+  </div>
+</div>
+  <!-- ===== REVIEW MODAL ===== -->
+  <div id="reviewModal">
+    <div class="modal-content">
+      <button class="close-modal">X</button>
+      <h3 id="modal-product-name">Leave a Review</h3>
+      <input type="text" id="reviewer-name" placeholder="Your name" required>
+      <textarea id="review-text" placeholder="Write your feedback..." required></textarea>
+      <label for="review-rating">Rating:</label>
+      <select id="review-rating">
+        <option value="5">⭐️⭐️⭐️⭐️⭐️</option>
+        <option value="4">⭐️⭐️⭐️⭐️</option>
+        <option value="3">⭐️⭐️⭐️</option>
+        <option value="2">⭐️⭐️</option>
+        <option value="1">⭐️</option>
+      </select><br>
+      <button id="submitReview">Submit Review</button>
+    </div>
+  </div>
+
+  <!-- ===== CUSTOMER REVIEWS ===== -->
+  <section class="customer-reviews">
+    <h2>Customer Reviews</h2>
+    <div id="reviews-list" class="reviews-list">
+      <p>No reviews yet - be the first to share your thoughts!</p>
+    </div>
+  </section>
+     </section><br>
+    </main>
+         <!-- Footer Section -->
+      <footer>
+                <!-- Back to top -->
+        <div class="back-to-top">
+          <a href="#top"><strong>Back to top</strong></a>
+         </div>
+
+         <div class="footer-top">
+            <!-- Left: Copyright & Quick Links -->
+          <div class="footer-left">
+           <p>&copy; 2025 Treats Bakery - All rights reserved</p>
+           <ul class="quick-links">
+             <li><a href="index.html">Home</a></li>
+             <li><a href="About.html">About Us</a></li>
+             <li><a href="Products.html">Products</a></li>
+             <li><a href="Gallery.html">Gallery</a></li>
+             <li><a href="Enquiry.html">Enquiry</a></li>
+             <li><a href="Contact.html">Contact</a></li>
+            </ul>
+          </div>
+
+             <!-- Center: Contact Info & Hours -->
+          <div class="footer-center">
+           <p><strong>📍 Address:</strong> 104 Caledon St, Townsend Estate, Cape Town</p>
+           <p><strong>📞 Phone:</strong> +27 670 122 300</p>
+           <p><strong>✉️ Email:</strong> 
+           <a href="mailto:info@treatsbakery.co.za">info@treatsbakery.co.za</a>
+           </p>
+           <p><strong>⏰ Hours:</strong> Mon–Sat 7:00 AM – 6:00 PM | Sun Closed</p>
+                <!-- Date and time Script -->
+                 <h2>Current date and time</h2>
+            <div class="clock-container">
+               <div id="digital-clock" class="digital-clock">
+                 <div class="time">00:00:00</div>
+                 <div class="date">Loading...</div>
+               </div>
+            </div>
+
+            <!-- Small Map -->
+           <div class="footer-map">
+              <iframe 
+               src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3311.3125935355074!2d18.539427975710225!3d-33.90735347321187!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!
+               1s0x1dcc5b9767a5ff47%3A0xdc1af4a0c62d4545!2s104%20Caledon%20St%2C%20Townsend%20Estate%
+               2C%20Cape%20Town%2C%207460!5e0!3m2!1sen!2sza!4v1754692540704!5m2!1sen!2sza"
+               width="480" height="150" style="border:0;" allowfullscreen="" loading="lazy">
+              </iframe>
+            </div>
+          </div>
+
+           <!-- Right: Social Media -->
+          <div class="footer-right">
+            <p><strong>Follow us:</strong></p>
+            <a href="https://facebook.com" target="_blank">
+            <img src="assets/images/facebook image.png" alt="Facebook">
+            </a>
+            <a href="https://instagram.com" target="_blank">
+            <img src="assets/images/instagram.jpg" alt="Instagram">
+            </a>
+            <a href="https://twitter.com" target="_blank">
+            <img src="assets/images/X_logo.jpg" alt="Twitter">
+            </a>
+           </div>
+         </div>
+      </footer> 
+      
+  </body>
+  <script src="Js/Script.js"></script>
+    
+</html>
