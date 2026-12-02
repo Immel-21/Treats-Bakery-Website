@@ -3,7 +3,7 @@
 A responsive multi-page website created for **Treats Bakery** as part of my school **Portfolio of Evidence (POE)** project.
 
 ## 🌐 Live Demo
-👉 **[View the Live Website Here](https://github.io)**
+👉 **[View the Live Website Here](https://immel-21.github.io/Treats-Bakery-Website/)**
 
 ## 📄 Pages Included
 * **Home (`index.html`):** Welcome landing page and featured treats.
